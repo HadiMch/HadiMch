@@ -43,6 +43,16 @@ A PHP/MySQL music website prototype with registration and an administrator area.
 ### [Phishing Research Study](https://github.com/HadiMch/Phishing-Research)
 A research project covering phishing methods, case studies, detection, and prevention practices.
 
+### [CRM Mobile App](https://github.com/HadiMch/CRM_Mobile_App)
+A Flutter CRM mobile application repository. Its current published README describes the Flutter scaffold; detailed CRM workflows and runtime verification remain to be documented.
+
+**Technology:** Flutter, Dart.
+
+### [WooCommerce Flutter](https://github.com/HadiMch/woo_commerce_flutter)
+A Flutter mobile-commerce project repository with product imagery and platform scaffolding. WooCommerce API integration and live commerce behavior should be treated as unverified until tested.
+
+**Technology:** Flutter, Dart.
+
 ---
 
 ## Technical Skills
