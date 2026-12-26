@@ -13,6 +13,19 @@ I build practical web and mobile applications, with a focus on clean user experi
 
 ## Featured Projects
 
+## Project CI
+
+[![NexaFlow](https://github.com/HadiMch/NexaFlow/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/HadiMch/NexaFlow/actions/workflows/ci.yaml)
+[![PixelLock](https://github.com/HadiMch/Image-En-Decryption-Mobile-App/actions/workflows/flutter.yml/badge.svg?branch=main)](https://github.com/HadiMch/Image-En-Decryption-Mobile-App/actions/workflows/flutter.yml)
+[![College Management](https://github.com/HadiMch/College-Management-System/actions/workflows/dotnet-framework.yml/badge.svg?branch=main)](https://github.com/HadiMch/College-Management-System/actions/workflows/dotnet-framework.yml)
+[![Akhbar](https://github.com/HadiMch/Akhbar-Website/actions/workflows/php-lint.yml/badge.svg?branch=main)](https://github.com/HadiMch/Akhbar-Website/actions/workflows/php-lint.yml)
+[![Musicaz](https://github.com/HadiMch/Musicaz/actions/workflows/php-lint.yml/badge.svg?branch=main)](https://github.com/HadiMch/Musicaz/actions/workflows/php-lint.yml)
+[![CRM Mobile](https://github.com/HadiMch/CRM_Mobile_App/actions/workflows/flutter.yml/badge.svg?branch=master)](https://github.com/HadiMch/CRM_Mobile_App/actions/workflows/flutter.yml)
+[![WooCommerce Flutter](https://github.com/HadiMch/woo_commerce_flutter/actions/workflows/flutter.yml/badge.svg?branch=master)](https://github.com/HadiMch/woo_commerce_flutter/actions/workflows/flutter.yml)
+[![Phishing Research](https://github.com/HadiMch/Phishing-Research/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/HadiMch/Phishing-Research/actions/workflows/docs.yml)
+
+---
+
 ### [NexaFlow](https://github.com/HadiMch/NexaFlow)
 A full-stack business management and collaboration platform. Its completed Phase 6 release includes verified registration, MFA/TOTP, passkeys, Google and Microsoft sign-in, session and account security, workspace invitations, and ownership transfer.
 
