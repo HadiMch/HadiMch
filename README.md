@@ -60,7 +60,7 @@ A Flutter CRM mobile application with authentication, contacts, leads, opportuni
 **Technology:** Flutter, Dart.
 
 ### WooCommerce Flutter *(private repository — access available on request)*
-A Flutter mobile-commerce application with product, category, cart, order, authentication, and WooCommerce API integration code. Live store behavior, checkout/payment flows, and end-to-end commerce remain unverified until tested against a configured store.
+A Flutter mobile-commerce application with product, category, cart, order, authentication, and WooCommerce API integration code. Its direct credential flow is local-demo only because client-bundled API secrets are extractable; production use requires a server-side proxy. Live store behavior, checkout/payment flows, and end-to-end commerce remain unverified.
 
 **Technology:** Flutter, Dart.
 
