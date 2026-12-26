@@ -21,24 +21,24 @@ A full-stack business management and collaboration platform. Its completed Phase
 **Verification:** 6,067 backend and frontend automated tests passed in the recorded regression baseline; the merged release branch also passed GitHub Actions CI.
 
 ### [PixelLock — Image Encryption & Decryption](https://github.com/HadiMch/Image-En-Decryption-Mobile-App)
-A Flutter mobile application for encrypting and decrypting image files, with password-based protection and local device storage.
+An academic Flutter application exploring password-protected image encryption and decryption. The source now has a conventional Flutter package layout, PBKDF2 app-lock verification, and automated unit-test/Android-build CI; it is not independently security-certified.
 
 **Technologies:** Flutter, Dart, AES-GCM, PBKDF2, secure storage.
 
 ### [Akhbar Website](https://github.com/HadiMch/Akhbar-Website)
-A responsive news portal with category-based content and an administration area for managing articles, users, and media.
+An academic PHP/MySQL news-portal prototype. Recent source hardening adds prepared account queries, password hashing, safer avatar upload validation, and environment-based database configuration.
 
-**Technologies:** PHP, HTML, CSS, JavaScript.
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
 ### [College Management System](https://github.com/HadiMch/College-Management-System)
-A Windows desktop application for managing student records, departments, teachers, and fee deposits.
+A C# Windows Forms academic desktop application for student, department, teacher, and fee workflows. Its sample admin login no longer contains a hard-coded default password.
 
 **Technologies:** C#, .NET Windows Forms, SQL Server.
 
 ### [Musicaz](https://github.com/HadiMch/Musicaz)
-A web-based music project featuring user registration, account access, and music content management.
+A PHP/MySQL music website prototype with registration and an administrator area. Recent updates add password hashing, prepared login/registration queries, session-protected admin access, and disable the unsafe legacy password-reset flow.
 
-**Technologies:** PHP, HTML, CSS, JavaScript.
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
 ### [Phishing Research Study](https://github.com/HadiMch/Phishing-Research)
 A research project covering phishing methods, case studies, detection, and prevention practices.
