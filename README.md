@@ -6,7 +6,7 @@ I build practical web and mobile applications, with a focus on clean user experi
 
 - 🌐 **Portfolio:** [hadi-mcheimech.pages.dev](https://hadi-mcheimech.pages.dev)
 - 💼 **LinkedIn:** [Hadi Mcheimech](https://www.linkedin.com/in/hadi-mcheimech-a23791309)
-- 📧 **Email:** [hadimcheimech7@gmail.com)
+- 📧 **Email:** [hadimcheimech7@gmail.com](mailto:hadimcheimech7@gmail.com)
 - 📍 **Based in:** Lebanon
 
 ---
