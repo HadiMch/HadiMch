@@ -20,8 +20,6 @@ I build practical web and mobile applications, with a focus on clean user experi
 [![College Management](https://github.com/HadiMch/College-Management-System/actions/workflows/dotnet-framework.yml/badge.svg?branch=main)](https://github.com/HadiMch/College-Management-System/actions/workflows/dotnet-framework.yml)
 [![Akhbar](https://github.com/HadiMch/Akhbar-Website/actions/workflows/php-lint.yml/badge.svg?branch=main)](https://github.com/HadiMch/Akhbar-Website/actions/workflows/php-lint.yml)
 [![Musicaz](https://github.com/HadiMch/Musicaz/actions/workflows/php-lint.yml/badge.svg?branch=main)](https://github.com/HadiMch/Musicaz/actions/workflows/php-lint.yml)
-[![CRM Mobile](https://github.com/HadiMch/CRM_Mobile_App/actions/workflows/flutter.yml/badge.svg?branch=master)](https://github.com/HadiMch/CRM_Mobile_App/actions/workflows/flutter.yml)
-[![WooCommerce Flutter](https://github.com/HadiMch/woo_commerce_flutter/actions/workflows/flutter.yml/badge.svg?branch=master)](https://github.com/HadiMch/woo_commerce_flutter/actions/workflows/flutter.yml)
 [![Phishing Research](https://github.com/HadiMch/Phishing-Research/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/HadiMch/Phishing-Research/actions/workflows/docs.yml)
 
 ---
@@ -56,12 +54,12 @@ A PHP/MySQL music website prototype with registration and an administrator area.
 ### [Phishing Research Study](https://github.com/HadiMch/Phishing-Research)
 A research project covering phishing methods, case studies, detection, and prevention practices.
 
-### [CRM Mobile App](https://github.com/HadiMch/CRM_Mobile_App)
+### CRM Mobile App *(private repository — access available on request)*
 A Flutter CRM mobile application with authentication, contacts, leads, opportunities, tasks, notes, local SQLite persistence, and a synchronization queue. Its README documents known demo-authentication and mock-backend limitations; production suitability is not claimed.
 
 **Technology:** Flutter, Dart.
 
-### [WooCommerce Flutter](https://github.com/HadiMch/woo_commerce_flutter)
+### WooCommerce Flutter *(private repository — access available on request)*
 A Flutter mobile-commerce application with product, category, cart, order, authentication, and WooCommerce API integration code. Live store behavior, checkout/payment flows, and end-to-end commerce remain unverified until tested against a configured store.
 
 **Technology:** Flutter, Dart.
