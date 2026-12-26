@@ -18,7 +18,7 @@ A full-stack business management and collaboration platform. Its completed Phase
 
 **Technology:** ASP.NET Core 10, React, TypeScript, PostgreSQL, Docker.
 
-**Verification:** 6,067 backend and frontend automated tests passed in the recorded regression baseline; the merged release branch also passed GitHub Actions CI.
+**Verification:** The Phase 6 release was merged into `main` after its backend and frontend GitHub Actions checks passed.
 
 ### [PixelLock — Image Encryption & Decryption](https://github.com/HadiMch/Image-En-Decryption-Mobile-App)
 An academic Flutter application exploring password-protected image encryption and decryption. The source now has a conventional Flutter package layout, PBKDF2 app-lock verification, and automated unit-test/Android-build CI; it is not independently security-certified.
