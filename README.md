@@ -14,9 +14,11 @@ I build practical web and mobile applications, with a focus on clean user experi
 ## Featured Projects
 
 ### [NexaFlow](https://github.com/HadiMch/NexaFlow)
-A full-stack workspace and productivity platform, built with an emphasis on account security, collaboration, and a polished user experience.
+A full-stack business management and collaboration platform. Its completed Phase 6 release includes verified registration, MFA/TOTP, passkeys, Google and Microsoft sign-in, session and account security, workspace invitations, and ownership transfer.
 
-**Focus areas:** ASP.NET Core, React, TypeScript, PostgreSQL, authentication, workspace management.
+**Technology:** ASP.NET Core 10, React, TypeScript, PostgreSQL, Docker.
+
+**Verification:** 6,067 backend and frontend automated tests passed in the recorded regression baseline; the merged release branch also passed GitHub Actions CI.
 
 ### [PixelLock — Image Encryption & Decryption](https://github.com/HadiMch/Image-En-Decryption-Mobile-App)
 A Flutter mobile application for encrypting and decrypting image files, with password-based protection and local device storage.
